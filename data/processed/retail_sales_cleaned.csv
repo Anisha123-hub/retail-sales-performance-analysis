@@ -1,0 +1,221 @@
+order_id,order_date,ship_date,customer_id,customer_name,segment,region,city,category,product_name,ship_mode,unit_price,cost_per_unit,quantity,discount,gross_sales,revenue,total_cost,profit,profit_margin,shipping_days,order_month,profit_status,high_value_order
+ORD-2025-1001,2025-05-06,2025-05-08,CUST-169,Noah Brown,Small Business,London,Wembley,Electronics,Webcam,Second Class,96.89,54.7,4,0.1,387.56,348.8,218.8,130.0,0.37,2,2025-05,Profit,Normal
+ORD-2025-1002,2025-04-30,2025-05-04,CUST-183,Grace Johnson,Corporate,London,Croydon,Electronics,Laptop,Standard Class,872.02,657.77,1,0.0,872.02,872.02,657.77,214.25,0.25,4,2025-04,Profit,High Value
+ORD-2025-1003,2025-03-23,2025-03-28,CUST-197,Oscar Evans,Consumer,Midlands,Birmingham,Office Supplies,Notebook Pack,Standard Class,11.89,4.95,2,0.0,23.78,23.78,9.9,13.88,0.58,5,2025-03,Profit,Normal
+ORD-2025-1004,2025-11-06,2025-11-09,CUST-115,Lily Thomas,Consumer,London,Wembley,Furniture,Standing Desk,First Class,329.58,247.37,1,0.1,329.58,296.62,247.37,49.25,0.17,3,2025-11,Profit,Normal
+ORD-2025-1005,2025-10-23,2025-10-25,CUST-198,Isla Davies,Consumer,North West,Preston,Accessories,Headset,Standard Class,68.69,38.82,1,0.1,68.69,61.82,38.82,23.0,0.37,2,2025-10,Profit,Normal
+ORD-2025-1006,2025-11-22,2025-11-28,CUST-185,Isla Davies,Small Business,South East,Oxford,Electronics,Monitor,First Class,215.92,152.11,1,0.05,215.92,205.12,152.11,53.01,0.26,6,2025-11,Profit,Normal
+ORD-2025-1007,2025-10-01,2025-10-06,CUST-181,Grace Johnson,Consumer,London,Croydon,Electronics,Webcam,First Class,95.92,50.79,1,0.05,95.92,91.12,50.79,40.33,0.44,5,2025-10,Profit,Normal
+ORD-2025-1008,2025-04-28,2025-05-03,CUST-108,Leo Taylor,Small Business,North West,Manchester,Furniture,Desk Chair,First Class,148.96,112.41,5,0.1,744.8,670.32,562.05,108.27,0.16,5,2025-04,Profit,High Value
+ORD-2025-1009,2025-07-22,2025-07-28,CUST-117,Leo Taylor,Small Business,London,Greenwich,Furniture,Desk Chair,First Class,153.52,116.45,3,0.0,460.56,460.56,349.35,111.21,0.24,6,2025-07,Profit,Normal
+ORD-2025-1010,2025-10-26,2025-10-29,CUST-165,Harry Roberts,Consumer,London,Greenwich,Office Supplies,Printer Paper,Standard Class,17.35,8.49,1,0.15,17.35,14.75,8.49,6.26,0.42,3,2025-10,Profit,Normal
+ORD-2025-1011,2025-12-15,2025-12-18,CUST-159,Grace Johnson,Corporate,London,Croydon,Electronics,Monitor,First Class,232.9,153.6,1,0.05,232.9,221.26,153.6,67.66,0.31,3,2025-12,Profit,Normal
+ORD-2025-1012,2025-12-16,2025-12-22,CUST-143,Noah Brown,Corporate,Midlands,Birmingham,Electronics,Laptop,Second Class,852.3,584.67,4,0.1,3409.2,3068.28,2338.68,729.6,0.24,6,2025-12,Profit,High Value
+ORD-2025-1013,2025-09-14,2025-09-19,CUST-180,Isla Davies,Small Business,South East,Guildford,Accessories,Keyboard,First Class,44.02,22.1,3,0.0,132.06,132.06,66.3,65.76,0.5,5,2025-09,Profit,Normal
+ORD-2025-1014,2025-03-24,2025-03-28,CUST-100,Ethan Walker,Corporate,London,Wembley,Accessories,USB-C Cable,Second Class,14.31,6.09,4,0.05,57.24,54.38,24.36,30.02,0.55,4,2025-03,Profit,Normal
+ORD-2025-1015,2025-06-07,2025-06-10,CUST-110,Noah Brown,Small Business,London,Wembley,Electronics,Laptop,Second Class,829.58,612.77,1,0.05,829.58,788.1,612.77,175.33,0.22,3,2025-06,Profit,High Value
+ORD-2025-1016,2025-03-07,2025-03-11,CUST-167,Ethan Walker,Corporate,Scotland,Edinburgh,Electronics,Monitor,Standard Class,214.7,166.48,7,0.0,1502.9,1502.9,1165.36,337.54,0.22,4,2025-03,Profit,High Value
+ORD-2025-1017,2025-06-09,2025-06-12,CUST-166,Harry Roberts,Consumer,North West,Liverpool,Office Supplies,Printer Paper,Standard Class,17.99,8.62,3,0.0,53.97,53.97,25.86,28.11,0.52,3,2025-06,Profit,Normal
+ORD-2025-1018,2025-10-29,2025-11-02,CUST-190,Ava Smith,Consumer,London,London,Accessories,Mouse,Standard Class,25.82,9.51,3,0.0,77.46,77.46,28.53,48.93,0.63,4,2025-10,Profit,Normal
+ORD-2025-1019,2025-09-21,2025-09-24,CUST-116,Ethan Walker,Small Business,North West,Manchester,Electronics,Laptop,Second Class,857.1,571.4,3,0.0,2571.3,2571.3,1714.2,857.1,0.33,3,2025-09,Profit,High Value
+ORD-2025-1020,2025-04-08,2025-04-10,CUST-152,Harry Roberts,Small Business,North West,Bolton,Accessories,Mouse,Standard Class,23.67,10.08,3,0.05,71.01,67.46,30.24,37.22,0.55,2,2025-04,Profit,Normal
+ORD-2025-1021,2025-02-01,2025-02-04,CUST-131,Leo Taylor,Consumer,Midlands,Birmingham,Electronics,Webcam,First Class,97.81,55.38,2,0.15,195.62,166.28,110.76,55.52,0.33,3,2025-02,Profit,Normal
+ORD-2025-1022,2025-05-23,2025-05-26,CUST-170,Noah Brown,Consumer,London,Croydon,Office Supplies,Notebook Pack,First Class,11.94,4.94,5,0.0,59.7,59.7,24.7,35.0,0.59,3,2025-05,Profit,Normal
+ORD-2025-1023,2025-05-02,2025-05-04,CUST-151,Ava Smith,Consumer,North West,Manchester,Office Supplies,Printer Paper,Second Class,16.94,8.74,2,0.0,33.88,33.88,17.48,16.4,0.48,2,2025-05,Profit,Normal
+ORD-2025-1024,2025-08-21,2025-08-24,CUST-171,Harry Roberts,Consumer,Scotland,Aberdeen,Electronics,Laptop,Standard Class,834.34,646.22,4,0.1,3337.36,3003.62,2584.88,418.74,0.14,3,2025-08,Profit,High Value
+ORD-2025-1025,2025-10-24,2025-10-29,CUST-106,Ethan Walker,Corporate,London,London,Accessories,Headset,First Class,70.96,35.32,1,0.0,70.96,70.96,35.32,35.64,0.5,5,2025-10,Profit,Normal
+ORD-2025-1026,2025-04-06,2025-04-07,CUST-151,Noah Brown,Small Business,London,London,Office Supplies,Printer Paper,Standard Class,18.23,8.86,1,0.1,18.23,16.41,8.86,7.55,0.46,1,2025-04,Profit,Normal
+ORD-2025-1027,2025-08-03,2025-08-07,CUST-133,Leo Taylor,Small Business,Midlands,Birmingham,Accessories,USB-C Cable,First Class,14.59,6.15,3,0.0,43.77,43.77,18.45,25.32,0.58,4,2025-08,Profit,Normal
+ORD-2025-1028,2025-03-09,2025-03-13,CUST-196,Noah Brown,Consumer,London,Greenwich,Furniture,Desk Chair,Second Class,166.6,119.28,2,0.05,333.2,316.54,238.56,77.98,0.25,4,2025-03,Profit,Normal
+ORD-2025-1029,2025-02-07,2025-02-11,CUST-144,Noah Brown,Consumer,Scotland,Glasgow,Accessories,USB-C Cable,Second Class,14.5,5.93,3,0.0,43.5,43.5,17.79,25.71,0.59,4,2025-02,Profit,Normal
+ORD-2025-1030,2025-11-10,2025-11-18,CUST-185,Grace Johnson,Unknown,London,Wembley,Accessories,Headset,First Class,70.93,39.48,5,0.05,354.65,336.92,197.4,139.52,0.41,8,2025-11,Profit,Normal
+ORD-2025-1031,2025-05-16,2025-05-18,CUST-134,Isla Davies,Small Business,Scotland,Edinburgh,Electronics,Monitor,Standard Class,215.78,153.85,1,0.05,215.78,204.99,153.85,51.14,0.25,2,2025-05,Profit,Normal
+ORD-2025-1032,2025-09-16,2025-09-20,CUST-111,Lily Thomas,Corporate,South East,Guildford,Furniture,Desk Lamp,Standard Class,40.14,21.9,6,0.2,240.84,192.67,131.4,61.27,0.32,4,2025-09,Profit,Normal
+ORD-2025-1033,2025-11-23,2025-12-01,CUST-190,Lily Thomas,Small Business,South East,Reading,Electronics,Laptop,Standard Class,877.63,653.63,1,0.05,877.63,833.75,653.63,180.12,0.22,8,2025-11,Profit,High Value
+ORD-2025-1034,2025-10-07,2025-10-08,CUST-155,Mia Wilson,Consumer,London,Croydon,Electronics,Monitor,Second Class,219.37,161.22,2,0.05,438.74,416.8,322.44,94.36,0.23,1,2025-10,Profit,Normal
+ORD-2025-1035,2025-07-03,2025-07-05,CUST-199,Grace Johnson,Corporate,North West,Manchester,Furniture,Desk Chair,First Class,162.31,112.03,1,0.0,162.31,162.31,112.03,50.28,0.31,2,2025-07,Profit,Normal
+ORD-2025-1036,2025-03-25,2025-04-02,CUST-103,Mia Wilson,Small Business,London,Croydon,Furniture,Desk Lamp,Second Class,42.61,24.41,5,0.2,213.05,170.44,122.05,48.39,0.28,8,2025-03,Profit,Normal
+ORD-2025-1037,2025-05-17,2025-05-19,CUST-104,Harry Roberts,Consumer,North West,Liverpool,Furniture,Standing Desk,Standard Class,309.56,255.02,4,0.05,1238.24,1176.33,1020.08,156.25,0.13,2,2025-05,Profit,High Value
+ORD-2025-1038,2025-04-25,2025-04-26,CUST-108,Isla Davies,Corporate,South East,Reading,Office Supplies,Notebook Pack,First Class,10.74,5.16,1,0.0,10.74,10.74,5.16,5.58,0.52,1,2025-04,Profit,Normal
+ORD-2025-1039,2025-01-15,2025-01-17,CUST-133,Ava Smith,Consumer,South East,Guildford,Office Supplies,Printer Paper,First Class,18.06,8.89,8,0.0,144.48,144.48,71.12,73.36,0.51,2,2025-01,Profit,Normal
+ORD-2025-1040,2025-08-12,2025-08-16,CUST-173,Leo Taylor,Corporate,South East,Guildford,Furniture,Standing Desk,Standard Class,311.14,220.92,3,0.05,933.42,886.75,662.76,223.99,0.25,4,2025-08,Profit,High Value
+ORD-2025-1041,2025-07-06,2025-07-09,CUST-179,Oscar Evans,Small Business,South East,Reading,Furniture,Desk Lamp,Standard Class,41.63,23.33,7,0.3,291.41,203.99,163.31,40.68,0.2,3,2025-07,Profit,Normal
+ORD-2025-1042,2025-12-08,2025-12-11,CUST-116,Leo Taylor,Corporate,Scotland,Aberdeen,Furniture,Desk Lamp,First Class,44.48,22.52,2,0.05,88.96,84.51,45.04,39.47,0.47,3,2025-12,Profit,Normal
+ORD-2025-1043,2025-11-12,2025-11-16,CUST-138,Isla Davies,Consumer,Midlands,Coventry,Furniture,Standing Desk,Second Class,299.97,235.18,2,0.2,599.94,479.95,470.36,9.59,0.02,4,2025-11,Profit,Normal
+ORD-2025-1044,2025-08-27,2025-08-30,CUST-194,Mia Wilson,Small Business,Midlands,Leicester,Accessories,USB-C Cable,Standard Class,15.55,6.08,3,0.05,46.65,44.32,18.24,26.08,0.59,3,2025-08,Profit,Normal
+ORD-2025-1045,2025-02-17,2025-02-22,CUST-128,Leo Taylor,Consumer,Midlands,Unknown,Accessories,Headset,Standard Class,68.52,38.78,4,0.1,274.08,246.67,155.12,91.55,0.37,5,2025-02,Profit,Normal
+ORD-2025-1046,2025-11-09,2025-11-15,CUST-180,Ethan Walker,Consumer,London,Greenwich,Electronics,Laptop,First Class,853.3,644.02,1,0.05,853.3,810.63,644.02,166.61,0.21,6,2025-11,Profit,High Value
+ORD-2025-1047,2025-05-05,2025-05-07,CUST-198,Noah Brown,Corporate,South East,Oxford,Furniture,Desk Lamp,Standard Class,40.82,22.7,4,0.2,163.28,130.62,90.8,39.82,0.3,2,2025-05,Profit,Normal
+ORD-2025-1048,2025-01-26,2025-01-30,CUST-117,Harry Roberts,Small Business,North West,Bolton,Accessories,Keyboard,First Class,44.29,20.71,6,0.0,265.74,265.74,124.26,141.48,0.53,4,2025-01,Profit,Normal
+ORD-2025-1049,2025-11-10,2025-11-15,CUST-170,Harry Roberts,Consumer,Midlands,Nottingham,Office Supplies,Printer Paper,First Class,18.21,9.09,6,0.0,109.26,109.26,54.54,54.72,0.5,5,2025-11,Profit,Normal
+ORD-2025-1050,2025-11-23,2025-11-26,CUST-130,Isla Davies,Corporate,South East,Reading,Office Supplies,Notebook Pack,Standard Class,12.0,4.95,4,0.05,48.0,45.6,19.8,25.8,0.57,3,2025-11,Profit,Normal
+ORD-2025-1051,2025-06-21,2025-06-24,CUST-129,Lily Thomas,Small Business,London,Wembley,Furniture,Desk Lamp,Standard Class,39.62,22.61,3,0.0,118.86,118.86,67.83,51.03,0.43,3,2025-06,Profit,Normal
+ORD-2025-1052,2025-07-28,2025-07-31,CUST-153,Lily Thomas,Small Business,London,Greenwich,Furniture,Desk Lamp,First Class,41.42,22.26,2,0.0,82.84,82.84,44.52,38.32,0.46,3,2025-07,Profit,Normal
+ORD-2025-1053,2025-09-02,2025-09-03,CUST-153,Grace Johnson,Small Business,North West,Bolton,Electronics,Laptop,First Class,844.52,630.02,2,0.1,1689.04,1520.14,1260.04,260.1,0.17,1,2025-09,Profit,High Value
+ORD-2025-1054,2025-09-07,2025-09-09,CUST-143,Lily Thomas,Small Business,North West,Liverpool,Office Supplies,Printer Paper,Standard Class,19.36,9.06,2,0.0,38.72,38.72,18.12,20.6,0.53,2,2025-09,Profit,Normal
+ORD-2025-1055,2025-07-21,2025-07-25,CUST-154,Mia Wilson,Corporate,Scotland,Glasgow,Office Supplies,Notebook Pack,Standard Class,12.12,4.99,3,0.0,36.36,36.36,14.97,21.39,0.59,4,2025-07,Profit,Normal
+ORD-2025-1056,2025-04-19,2025-04-22,CUST-135,Lily Thomas,Corporate,London,Wembley,Electronics,Laptop,Standard Class,784.76,619.34,2,0.15,1569.52,1334.09,1238.68,95.41,0.07,3,2025-04,Profit,High Value
+ORD-2025-1057,2025-06-29,2025-07-01,CUST-105,Ava Smith,Consumer,London,London,Office Supplies,Notebook Pack,Standard Class,12.03,5.49,1,0.15,12.03,10.23,5.49,4.74,0.46,2,2025-06,Profit,Normal
+ORD-2025-1058,2025-03-06,2025-03-09,CUST-159,Isla Davies,Corporate,Midlands,Coventry,Electronics,Laptop,Standard Class,843.46,627.48,1,0.15,843.46,716.94,627.48,89.46,0.12,3,2025-03,Profit,High Value
+ORD-2025-1059,2025-03-25,2025-04-01,CUST-139,Ethan Walker,Small Business,Midlands,Birmingham,Accessories,USB-C Cable,Second Class,14.98,5.72,1,0.0,14.98,14.98,5.72,9.26,0.62,7,2025-03,Profit,Normal
+ORD-2025-1060,2025-02-08,2025-02-12,CUST-189,Isla Davies,Small Business,Scotland,Edinburgh,Furniture,Standing Desk,First Class,324.17,247.22,5,0.05,1620.85,1539.81,1236.1,303.71,0.2,4,2025-02,Profit,High Value
+ORD-2025-1061,2025-06-27,2025-07-01,CUST-182,Oscar Evans,Consumer,North West,Manchester,Electronics,Monitor,Second Class,226.96,149.36,3,0.0,680.88,680.88,448.08,232.8,0.34,4,2025-06,Profit,High Value
+ORD-2025-1062,2025-11-22,2025-11-28,CUST-122,Grace Johnson,Small Business,London,Wembley,Office Supplies,Notebook Pack,Second Class,12.67,4.72,2,0.0,25.34,25.34,9.44,15.9,0.63,6,2025-11,Profit,Normal
+ORD-2025-1063,2025-08-27,2025-08-30,CUST-131,Noah Brown,Corporate,North West,Bolton,Accessories,USB-C Cable,Second Class,15.35,6.53,4,0.0,61.4,61.4,26.12,35.28,0.57,3,2025-08,Profit,Normal
+ORD-2025-1064,2025-06-22,2025-06-23,CUST-127,Oscar Evans,Corporate,North West,Bolton,Accessories,Mouse,Second Class,24.01,9.77,5,0.0,120.05,120.05,48.85,71.2,0.59,1,2025-06,Profit,Normal
+ORD-2025-1065,2025-10-12,2025-10-13,CUST-192,Lily Thomas,Corporate,North West,Preston,Accessories,Headset,First Class,70.28,37.23,7,0.0,491.96,491.96,260.61,231.35,0.47,1,2025-10,Profit,Normal
+ORD-2025-1066,2025-08-18,2025-08-23,CUST-188,Leo Taylor,Corporate,Midlands,Nottingham,Accessories,Mouse,First Class,23.45,10.03,1,0.0,23.45,23.45,10.03,13.42,0.57,5,2025-08,Profit,Normal
+ORD-2025-1067,2025-08-06,2025-08-14,CUST-158,Isla Davies,Corporate,South East,Guildford,Accessories,USB-C Cable,Second Class,14.36,6.11,3,0.05,43.08,40.93,18.33,22.6,0.55,8,2025-08,Profit,Normal
+ORD-2025-1068,2025-06-11,2025-06-13,CUST-123,Leo Taylor,Consumer,London,Croydon,Accessories,Mouse,First Class,24.08,10.62,3,0.1,72.24,65.02,31.86,33.16,0.51,2,2025-06,Profit,Normal
+ORD-2025-1069,2025-02-21,2025-02-27,CUST-138,Ava Smith,Small Business,London,Wembley,Office Supplies,Notebook Pack,First Class,11.62,4.94,2,0.0,23.24,23.24,9.88,13.36,0.57,6,2025-02,Profit,Normal
+ORD-2025-1070,2025-10-11,2025-10-14,CUST-196,Harry Roberts,Consumer,London,London,Accessories,Keyboard,Standard Class,46.46,20.92,7,0.05,325.22,308.96,146.44,162.52,0.53,3,2025-10,Profit,Normal
+ORD-2025-1071,2025-08-14,2025-08-17,CUST-161,Noah Brown,Consumer,London,Greenwich,Accessories,USB-C Cable,Second Class,15.14,6.31,7,0.0,105.98,105.98,44.17,61.81,0.58,3,2025-08,Profit,Normal
+ORD-2025-1072,2025-03-19,2025-03-21,CUST-131,Noah Brown,Small Business,London,London,Office Supplies,Notebook Pack,Second Class,11.23,5.04,3,0.0,33.69,33.69,15.12,18.57,0.55,2,2025-03,Profit,Normal
+ORD-2025-1073,2025-09-25,2025-09-28,CUST-175,Lily Thomas,Corporate,Midlands,Coventry,Accessories,USB-C Cable,First Class,15.16,6.19,6,0.0,90.96,90.96,37.14,53.82,0.59,3,2025-09,Profit,Normal
+ORD-2025-1074,2025-04-17,2025-04-21,CUST-130,Mia Wilson,Small Business,London,London,Accessories,USB-C Cable,Standard Class,14.26,5.68,2,0.0,28.52,28.52,11.36,17.16,0.6,4,2025-04,Profit,Normal
+ORD-2025-1075,2025-12-19,2025-12-23,CUST-190,Isla Davies,Small Business,London,Greenwich,Accessories,Keyboard,Second Class,45.94,22.26,2,0.0,91.88,91.88,44.52,47.36,0.52,4,2025-12,Profit,Normal
+ORD-2025-1076,2025-11-17,2025-11-21,CUST-114,Grace Johnson,Consumer,Midlands,Leicester,Electronics,Monitor,First Class,222.2,157.15,5,0.0,1111.0,1111.0,785.75,325.25,0.29,4,2025-11,Profit,High Value
+ORD-2025-1077,2025-02-06,2025-02-07,CUST-172,Isla Davies,Corporate,Scotland,Edinburgh,Accessories,Keyboard,Standard Class,43.78,22.2,4,0.05,175.12,166.36,88.8,77.56,0.47,1,2025-02,Profit,Normal
+ORD-2025-1078,2025-05-20,2025-05-24,CUST-105,Lily Thomas,Small Business,Midlands,Nottingham,Office Supplies,Notebook Pack,Second Class,12.14,4.86,2,0.0,24.28,24.28,9.72,14.56,0.6,4,2025-05,Profit,Normal
+ORD-2025-1079,2025-04-28,2025-05-05,CUST-102,Isla Davies,Small Business,London,London,Accessories,USB-C Cable,Standard Class,16.12,6.11,5,0.05,80.6,76.57,30.55,46.02,0.6,7,2025-04,Profit,Normal
+ORD-2025-1080,2025-05-23,2025-05-25,CUST-162,Noah Brown,Corporate,South East,Oxford,Accessories,Keyboard,Second Class,42.86,22.58,3,0.05,128.58,122.15,67.74,54.41,0.45,2,2025-05,Profit,Normal
+ORD-2025-1081,2025-03-24,2025-03-27,CUST-151,Grace Johnson,Consumer,South East,Brighton,Furniture,Standing Desk,Second Class,297.91,247.56,4,0.05,1191.64,1132.06,990.24,141.82,0.13,3,2025-03,Profit,High Value
+ORD-2025-1082,2025-03-01,2025-03-09,CUST-100,Grace Johnson,Corporate,South East,Guildford,Electronics,Monitor,Second Class,230.2,149.91,2,0.05,460.4,437.38,299.82,137.56,0.31,8,2025-03,Profit,Normal
+ORD-2025-1083,2025-11-15,2025-11-20,CUST-126,Isla Davies,Small Business,London,Wembley,Electronics,Laptop,Standard Class,882.75,630.24,3,0.1,2648.25,2383.43,1890.72,492.71,0.21,5,2025-11,Profit,High Value
+ORD-2025-1084,2025-03-04,2025-03-05,CUST-190,Mia Wilson,Corporate,South East,Oxford,Accessories,Headset,First Class,72.3,40.88,3,0.1,216.9,195.21,122.64,72.57,0.37,1,2025-03,Profit,Normal
+ORD-2025-1085,2025-04-26,2025-05-04,CUST-115,Mia Wilson,Corporate,Midlands,Birmingham,Electronics,Laptop,First Class,841.66,601.31,6,0.05,5049.96,4797.46,3607.86,1189.6,0.25,8,2025-04,Profit,High Value
+ORD-2025-1086,2025-08-01,2025-08-07,CUST-170,Mia Wilson,Corporate,Midlands,Leicester,Accessories,Headset,Standard Class,67.51,36.76,8,0.0,540.08,540.08,294.08,246.0,0.46,6,2025-08,Profit,High Value
+ORD-2025-1087,2025-02-05,2025-02-08,CUST-164,Isla Davies,Consumer,Midlands,Coventry,Accessories,USB-C Cable,Second Class,14.95,6.08,4,0.05,59.8,56.81,24.32,32.49,0.57,3,2025-02,Profit,Normal
+ORD-2025-1088,2025-03-18,2025-03-21,CUST-197,Grace Johnson,Corporate,London,Greenwich,Furniture,Desk Lamp,Second Class,42.46,23.76,2,0.05,84.92,80.67,47.52,33.15,0.41,3,2025-03,Profit,Normal
+ORD-2025-1089,2025-10-20,2025-10-23,CUST-140,Harry Roberts,Small Business,North West,Liverpool,Furniture,Desk Chair,Second Class,160.08,121.69,5,0.1,800.4,720.36,608.45,111.91,0.16,3,2025-10,Profit,High Value
+ORD-2025-1090,2025-09-11,2025-09-18,CUST-142,Noah Brown,Corporate,Scotland,Edinburgh,Furniture,Standing Desk,Standard Class,306.72,266.11,1,0.3,306.72,214.7,266.11,-51.41,-0.24,7,2025-09,Loss,Normal
+ORD-2025-1091,2025-03-15,2025-03-18,CUST-160,Isla Davies,Corporate,Scotland,Glasgow,Office Supplies,Printer Paper,First Class,18.45,8.69,3,0.0,55.35,55.35,26.07,29.28,0.53,3,2025-03,Profit,Normal
+ORD-2025-1092,2025-06-18,2025-06-24,CUST-140,Harry Roberts,Small Business,South East,Brighton,Furniture,Desk Lamp,Standard Class,40.2,23.44,5,0.05,201.0,190.95,117.2,73.75,0.39,6,2025-06,Profit,Normal
+ORD-2025-1093,2025-04-27,2025-05-02,CUST-181,Noah Brown,Corporate,London,Wembley,Accessories,USB-C Cable,Standard Class,14.87,6.17,2,0.0,29.74,29.74,12.34,17.4,0.59,5,2025-04,Profit,Normal
+ORD-2025-1094,2025-01-24,2025-01-27,CUST-155,Mia Wilson,Consumer,London,London,Furniture,Desk Lamp,First Class,42.8,22.93,1,0.05,42.8,40.66,22.93,17.73,0.44,3,2025-01,Profit,Normal
+ORD-2025-1095,2025-03-29,2025-03-31,CUST-187,Leo Taylor,Corporate,Midlands,Coventry,Furniture,Standing Desk,First Class,299.5,225.46,3,0.05,898.5,853.58,676.38,177.19,0.21,2,2025-03,Profit,High Value
+ORD-2025-1096,2025-08-24,2025-08-27,CUST-136,Grace Johnson,Consumer,London,Wembley,Accessories,Keyboard,Standard Class,44.2,22.75,1,0.1,44.2,39.78,22.75,17.03,0.43,3,2025-08,Profit,Normal
+ORD-2025-1097,2025-11-24,2025-12-01,CUST-138,Leo Taylor,Corporate,Scotland,Aberdeen,Office Supplies,Notebook Pack,Second Class,12.1,4.75,4,0.05,48.4,45.98,19.0,26.98,0.59,7,2025-11,Profit,Normal
+ORD-2025-1098,2025-10-22,2025-10-25,CUST-184,Lily Thomas,Corporate,London,Wembley,Electronics,Monitor,Standard Class,221.52,157.39,4,0.0,886.08,886.08,629.56,256.52,0.29,3,2025-10,Profit,High Value
+ORD-2025-1099,2025-11-07,2025-11-12,CUST-199,Leo Taylor,Small Business,North West,Manchester,Accessories,USB-C Cable,Second Class,14.47,6.04,5,0.15,72.35,61.5,30.2,31.3,0.51,5,2025-11,Profit,Normal
+ORD-2025-1100,2025-12-14,2025-12-19,CUST-117,Noah Brown,Small Business,Midlands,Leicester,Accessories,Mouse,First Class,25.06,9.54,4,0.1,100.24,90.22,38.16,52.06,0.58,5,2025-12,Profit,Normal
+ORD-2025-1101,2025-01-18,2025-01-22,CUST-137,Oscar Evans,Small Business,South East,Oxford,Electronics,Laptop,Second Class,862.16,633.91,4,0.0,3448.64,3448.64,2535.64,913.0,0.26,4,2025-01,Profit,High Value
+ORD-2025-1102,2025-09-29,2025-10-03,CUST-161,Isla Davies,Small Business,London,Wembley,Accessories,Keyboard,Second Class,46.95,22.93,2,0.0,93.9,93.9,45.86,48.04,0.51,4,2025-09,Profit,Normal
+ORD-2025-1103,2025-03-14,2025-03-19,CUST-186,Lily Thomas,Small Business,South East,Brighton,Electronics,Monitor,Second Class,207.88,149.19,1,0.1,207.88,187.09,149.19,37.9,0.2,5,2025-03,Profit,Normal
+ORD-2025-1104,2025-05-16,2025-05-20,CUST-186,Isla Davies,Small Business,North West,Manchester,Electronics,Monitor,Second Class,224.53,158.19,2,0.1,449.06,404.15,316.38,87.77,0.22,4,2025-05,Profit,Normal
+ORD-2025-1105,2025-12-12,2025-12-15,CUST-171,Oscar Evans,Small Business,Scotland,Glasgow,Electronics,Webcam,Standard Class,96.96,63.48,1,0.15,96.96,82.42,63.48,18.94,0.23,3,2025-12,Profit,Normal
+ORD-2025-1106,2025-12-25,2025-12-28,CUST-104,Isla Davies,Corporate,London,Greenwich,Electronics,Webcam,Standard Class,97.17,57.5,2,0.0,194.34,194.34,115.0,79.34,0.41,3,2025-12,Profit,Normal
+ORD-2025-1107,2025-07-18,2025-07-21,CUST-169,Lily Thomas,Small Business,London,Croydon,Electronics,Monitor,First Class,228.4,159.04,3,0.1,685.2,616.68,477.12,139.56,0.23,3,2025-07,Profit,High Value
+ORD-2025-1108,2025-12-02,2025-12-04,CUST-135,Ava Smith,Small Business,London,Greenwich,Furniture,Desk Lamp,Second Class,41.47,23.7,2,0.1,82.94,74.65,47.4,27.25,0.37,2,2025-12,Profit,Normal
+ORD-2025-1109,2025-07-05,2025-07-07,CUST-182,Oscar Evans,Consumer,South East,Reading,Accessories,Mouse,Second Class,24.23,9.91,4,0.05,96.92,92.07,39.64,52.43,0.57,2,2025-07,Profit,Normal
+ORD-2025-1110,2025-08-21,2025-08-23,CUST-102,Ava Smith,Corporate,London,London,Accessories,Headset,Standard Class,68.64,38.12,1,0.05,68.64,65.21,38.12,27.09,0.42,2,2025-08,Profit,Normal
+ORD-2025-1111,2025-02-05,2025-02-10,CUST-129,Oscar Evans,Consumer,North West,Liverpool,Accessories,Keyboard,First Class,49.17,20.36,3,0.05,147.51,140.13,61.08,79.05,0.56,5,2025-02,Profit,Normal
+ORD-2025-1112,2025-03-08,2025-03-12,CUST-103,Mia Wilson,Consumer,London,Croydon,Electronics,Laptop,Second Class,873.33,580.0,4,0.0,3493.32,3493.32,2320.0,1173.32,0.34,4,2025-03,Profit,High Value
+ORD-2025-1113,2025-03-31,2025-04-03,CUST-114,Noah Brown,Corporate,Midlands,Birmingham,Accessories,Mouse,Second Class,24.53,10.44,1,0.05,24.53,23.3,10.44,12.86,0.55,3,2025-03,Profit,Normal
+ORD-2025-1114,2025-08-20,2025-08-24,CUST-184,Grace Johnson,Corporate,Midlands,Birmingham,Furniture,Desk Chair,Second Class,160.41,110.04,7,0.0,1122.87,1122.87,770.28,352.59,0.31,4,2025-08,Profit,High Value
+ORD-2025-1115,2025-09-03,2025-09-09,CUST-191,Harry Roberts,Consumer,Scotland,Glasgow,Electronics,Webcam,Standard Class,92.28,56.5,2,0.0,184.56,184.56,113.0,71.56,0.39,6,2025-09,Profit,Normal
+ORD-2025-1116,2025-03-06,2025-03-09,CUST-141,Lily Thomas,Small Business,Midlands,Birmingham,Furniture,Desk Chair,First Class,155.33,116.0,3,0.1,465.99,419.39,348.0,71.39,0.17,3,2025-03,Profit,Normal
+ORD-2025-1117,2025-02-20,2025-02-25,CUST-198,Grace Johnson,Unknown,South East,Oxford,Accessories,Headset,Standard Class,70.13,37.01,1,0.1,70.13,63.12,37.01,26.11,0.41,5,2025-02,Profit,Normal
+ORD-2025-1118,2025-07-31,2025-08-03,CUST-112,Oscar Evans,Corporate,South East,Reading,Furniture,Standing Desk,Second Class,336.58,246.09,2,0.1,673.16,605.84,492.18,113.66,0.19,3,2025-07,Profit,High Value
+ORD-2025-1119,2025-12-18,2025-12-25,CUST-111,Lily Thomas,Consumer,London,Croydon,Electronics,Webcam,First Class,87.3,55.41,1,0.1,87.3,78.57,55.41,23.16,0.29,7,2025-12,Profit,Normal
+ORD-2025-1120,2025-10-12,2025-10-13,CUST-185,Noah Brown,Corporate,South East,Reading,Furniture,Desk Lamp,Second Class,40.89,23.78,7,0.1,286.23,257.61,166.46,91.15,0.35,1,2025-10,Profit,Normal
+ORD-2025-1121,2025-01-27,2025-02-03,CUST-173,Grace Johnson,Consumer,Scotland,Dundee,Electronics,Webcam,Standard Class,91.99,54.75,3,0.05,275.97,262.17,164.25,97.92,0.37,7,2025-01,Profit,Normal
+ORD-2025-1122,2025-06-29,2025-07-05,CUST-173,Leo Taylor,Corporate,South East,Brighton,Electronics,Webcam,First Class,96.92,56.9,2,0.1,193.84,174.46,113.8,60.66,0.35,6,2025-06,Profit,Normal
+ORD-2025-1123,2025-11-08,2025-11-15,CUST-123,Isla Davies,Small Business,Midlands,Birmingham,Accessories,USB-C Cable,Second Class,14.28,5.92,5,0.0,71.4,71.4,29.6,41.8,0.59,7,2025-11,Profit,Normal
+ORD-2025-1124,2025-03-15,2025-03-19,CUST-181,Ava Smith,Consumer,South East,Reading,Furniture,Desk Chair,First Class,156.96,111.99,2,0.0,313.92,313.92,223.98,89.94,0.29,4,2025-03,Profit,Normal
+ORD-2025-1125,2025-08-21,2025-08-24,CUST-199,Ethan Walker,Small Business,London,Greenwich,Office Supplies,Printer Paper,Standard Class,19.27,9.15,2,0.1,38.54,34.69,18.3,16.39,0.47,3,2025-08,Profit,Normal
+ORD-2025-1126,2025-12-12,2025-12-14,CUST-177,Harry Roberts,Corporate,London,London,Electronics,Laptop,Second Class,807.13,642.76,2,0.05,1614.26,1533.55,1285.52,248.03,0.16,2,2025-12,Profit,High Value
+ORD-2025-1127,2025-06-26,2025-06-29,CUST-162,Grace Johnson,Small Business,North West,Manchester,Accessories,Mouse,Second Class,27.12,10.41,2,0.1,54.24,48.82,20.82,28.0,0.57,3,2025-06,Profit,Normal
+ORD-2025-1128,2025-01-04,2025-01-06,CUST-197,Isla Davies,Corporate,London,London,Electronics,Laptop,Second Class,798.34,607.99,7,0.1,5588.38,5029.54,4255.93,773.61,0.15,2,2025-01,Profit,High Value
+ORD-2025-1129,2025-03-31,2025-04-02,CUST-171,Oscar Evans,Consumer,London,Greenwich,Electronics,Monitor,Second Class,231.15,150.61,3,0.0,693.45,693.45,451.83,241.62,0.35,2,2025-03,Profit,High Value
+ORD-2025-1130,2025-08-24,2025-08-31,CUST-173,Lily Thomas,Small Business,London,London,Furniture,Desk Lamp,First Class,42.75,23.71,5,0.1,213.75,192.38,118.55,73.82,0.38,7,2025-08,Profit,Normal
+ORD-2025-1131,2025-01-11,2025-01-18,CUST-158,Oscar Evans,Consumer,London,Greenwich,Furniture,Standing Desk,Second Class,298.51,239.43,1,0.3,298.51,208.96,239.43,-30.47,-0.15,7,2025-01,Loss,Normal
+ORD-2025-1132,2025-09-26,2025-09-27,CUST-128,Oscar Evans,Consumer,London,Greenwich,Electronics,Monitor,Standard Class,191.48,148.65,5,0.1,957.4,861.66,743.25,118.41,0.14,1,2025-09,Profit,High Value
+ORD-2025-1133,2025-06-28,2025-07-01,CUST-118,Leo Taylor,Consumer,Midlands,Coventry,Office Supplies,Printer Paper,Standard Class,17.82,8.55,7,0.05,124.74,118.5,59.85,58.65,0.49,3,2025-06,Profit,Normal
+ORD-2025-1134,2025-12-02,2025-12-03,CUST-159,Ethan Walker,Small Business,London,Croydon,Accessories,Headset,Second Class,74.57,35.83,7,0.05,521.99,495.89,250.81,245.08,0.49,1,2025-12,Profit,Normal
+ORD-2025-1135,2025-11-18,2025-11-21,CUST-180,Isla Davies,Corporate,Scotland,Aberdeen,Electronics,Webcam,First Class,93.33,55.29,2,0.05,186.66,177.33,110.58,66.75,0.38,3,2025-11,Profit,Normal
+ORD-2025-1136,2025-06-08,2025-06-11,CUST-136,Noah Brown,Small Business,South East,Brighton,Electronics,Laptop,Standard Class,899.0,584.39,1,0.05,899.0,854.05,584.39,269.66,0.32,3,2025-06,Profit,High Value
+ORD-2025-1137,2025-08-25,2025-08-29,CUST-105,Harry Roberts,Small Business,Midlands,Nottingham,Accessories,USB-C Cable,First Class,15.7,6.0,7,0.1,109.9,98.91,42.0,56.91,0.58,4,2025-08,Profit,Normal
+ORD-2025-1138,2025-09-14,2025-09-16,CUST-143,Noah Brown,Small Business,South East,Oxford,Accessories,Mouse,First Class,24.02,10.18,1,0.0,24.02,24.02,10.18,13.84,0.58,2,2025-09,Profit,Normal
+ORD-2025-1139,2025-08-13,2025-08-17,CUST-136,Lily Thomas,Corporate,London,Greenwich,Accessories,Keyboard,Second Class,45.36,21.47,3,0.05,136.08,129.28,64.41,64.87,0.5,4,2025-08,Profit,Normal
+ORD-2025-1140,2025-02-03,2025-02-06,CUST-132,Ethan Walker,Consumer,Midlands,Leicester,Electronics,Webcam,Second Class,95.27,54.15,3,0.05,285.81,271.52,162.45,109.07,0.4,3,2025-02,Profit,Normal
+ORD-2025-1141,2025-06-29,2025-07-02,CUST-116,Ethan Walker,Small Business,Midlands,Coventry,Electronics,Monitor,Standard Class,221.0,159.11,3,0.1,663.0,596.7,477.33,119.37,0.2,3,2025-06,Profit,High Value
+ORD-2025-1142,2025-03-07,2025-03-11,CUST-187,Grace Johnson,Consumer,Midlands,Leicester,Accessories,Headset,First Class,74.44,36.12,5,0.1,372.2,334.98,180.6,154.38,0.46,4,2025-03,Profit,Normal
+ORD-2025-1143,2025-01-10,2025-01-13,CUST-198,Harry Roberts,Consumer,South East,Guildford,Electronics,Webcam,Standard Class,103.11,50.71,1,0.0,103.11,103.11,50.71,52.4,0.51,3,2025-01,Profit,Normal
+ORD-2025-1144,2025-02-21,2025-02-25,CUST-167,Ava Smith,Small Business,London,Wembley,Accessories,Keyboard,Second Class,44.73,22.52,3,0.1,134.19,120.77,67.56,53.21,0.44,4,2025-02,Profit,Normal
+ORD-2025-1145,2025-03-20,2025-03-22,CUST-121,Harry Roberts,Consumer,London,Greenwich,Accessories,USB-C Cable,Second Class,15.17,5.85,5,0.1,75.85,68.26,29.25,39.02,0.57,2,2025-03,Profit,Normal
+ORD-2025-1146,2025-08-16,2025-08-20,CUST-129,Grace Johnson,Consumer,Midlands,Coventry,Furniture,Desk Chair,Second Class,158.67,112.73,4,0.2,634.68,507.74,450.92,56.82,0.11,4,2025-08,Profit,High Value
+ORD-2025-1147,2025-07-08,2025-07-12,CUST-198,Isla Davies,Corporate,Scotland,Edinburgh,Office Supplies,Notebook Pack,First Class,11.72,5.17,3,0.0,35.16,35.16,15.51,19.65,0.56,4,2025-07,Profit,Normal
+ORD-2025-1148,2025-04-13,2025-04-18,CUST-182,Harry Roberts,Corporate,South East,Reading,Office Supplies,Printer Paper,First Class,18.26,8.75,1,0.0,18.26,18.26,8.75,9.51,0.52,5,2025-04,Profit,Normal
+ORD-2025-1149,2025-05-26,2025-05-28,CUST-165,Mia Wilson,Corporate,North West,Manchester,Electronics,Monitor,Standard Class,227.92,156.91,1,0.05,227.92,216.52,156.91,59.61,0.28,2,2025-05,Profit,Normal
+ORD-2025-1150,2025-01-14,2025-01-17,CUST-149,Noah Brown,Corporate,North West,Preston,Accessories,Mouse,Standard Class,25.81,10.25,2,0.05,51.62,49.04,20.5,28.54,0.58,3,2025-01,Profit,Normal
+ORD-2025-1151,2025-11-29,2025-12-02,CUST-160,Mia Wilson,Small Business,South East,Brighton,Electronics,Laptop,Second Class,821.81,606.11,1,0.0,821.81,821.81,606.11,215.7,0.26,3,2025-11,Profit,High Value
+ORD-2025-1152,2025-01-10,2025-01-13,CUST-193,Ethan Walker,Small Business,Midlands,Birmingham,Office Supplies,Notebook Pack,Second Class,12.36,5.12,5,0.05,61.8,58.71,25.6,33.11,0.56,3,2025-01,Profit,Normal
+ORD-2025-1153,2025-06-04,2025-06-06,CUST-179,Harry Roberts,Consumer,North West,Liverpool,Electronics,Monitor,Standard Class,219.82,155.73,1,0.05,219.82,208.83,155.73,53.1,0.25,2,2025-06,Profit,Normal
+ORD-2025-1154,2025-11-20,2025-11-24,CUST-154,Ava Smith,Small Business,Midlands,Birmingham,Office Supplies,Notebook Pack,Second Class,12.61,4.88,1,0.0,12.61,12.61,4.88,7.73,0.61,4,2025-11,Profit,Normal
+ORD-2025-1155,2025-12-07,2025-12-11,CUST-167,Grace Johnson,Small Business,Midlands,Coventry,Accessories,Mouse,First Class,25.55,9.92,3,0.05,76.65,72.82,29.76,43.06,0.59,4,2025-12,Profit,Normal
+ORD-2025-1156,2025-01-23,2025-01-27,CUST-102,Oscar Evans,Consumer,London,Greenwich,Office Supplies,Printer Paper,Second Class,17.84,9.4,8,0.0,142.72,142.72,75.2,67.52,0.47,4,2025-01,Profit,Normal
+ORD-2025-1157,2025-10-25,2025-10-30,CUST-169,Oscar Evans,Small Business,North West,Manchester,Accessories,Mouse,Standard Class,25.83,10.33,2,0.0,51.66,51.66,20.66,31.0,0.6,5,2025-10,Profit,Normal
+ORD-2025-1158,2025-11-20,2025-11-22,CUST-158,Ava Smith,Corporate,South East,Oxford,Electronics,Webcam,Standard Class,99.96,55.05,1,0.1,99.96,89.96,55.05,34.91,0.39,2,2025-11,Profit,Normal
+ORD-2025-1159,2025-06-11,2025-06-18,CUST-169,Harry Roberts,Corporate,North West,Manchester,Electronics,Laptop,Standard Class,873.19,612.31,3,0.2,2619.57,2095.66,1836.93,258.73,0.12,7,2025-06,Profit,High Value
+ORD-2025-1160,2025-01-25,2025-01-31,CUST-147,Lily Thomas,Corporate,London,Wembley,Electronics,Webcam,First Class,96.23,54.71,2,0.0,192.46,192.46,109.42,83.04,0.43,6,2025-01,Profit,Normal
+ORD-2025-1161,2025-06-23,2025-07-01,CUST-166,Isla Davies,Consumer,North West,Bolton,Office Supplies,Notebook Pack,First Class,12.05,5.12,2,0.05,24.1,22.9,10.24,12.66,0.55,8,2025-06,Profit,Normal
+ORD-2025-1162,2025-10-07,2025-10-10,CUST-137,Isla Davies,Corporate,London,Croydon,Furniture,Standing Desk,First Class,299.85,260.09,1,0.05,299.85,284.86,260.09,24.77,0.09,3,2025-10,Profit,Normal
+ORD-2025-1163,2025-06-29,2025-07-02,CUST-178,Lily Thomas,Corporate,South East,Oxford,Furniture,Desk Lamp,First Class,40.31,21.88,4,0.3,161.24,112.87,87.52,25.35,0.22,3,2025-06,Profit,Normal
+ORD-2025-1164,2025-07-06,2025-07-10,CUST-103,Mia Wilson,Small Business,London,Greenwich,Electronics,Laptop,First Class,889.38,639.63,4,0.0,3557.52,3557.52,2558.52,999.0,0.28,4,2025-07,Profit,High Value
+ORD-2025-1165,2025-05-01,2025-05-06,CUST-172,Ava Smith,Small Business,London,London,Office Supplies,Notebook Pack,Standard Class,12.3,5.13,2,0.0,24.6,24.6,10.26,14.34,0.58,5,2025-05,Profit,Normal
+ORD-2025-1166,2025-07-10,2025-07-13,CUST-146,Lily Thomas,Corporate,South East,Guildford,Electronics,Webcam,First Class,94.95,53.03,1,0.0,94.95,94.95,53.03,41.92,0.44,3,2025-07,Profit,Normal
+ORD-2025-1167,2025-01-14,2025-01-19,CUST-171,Noah Brown,Corporate,London,London,Accessories,Headset,Second Class,70.21,36.97,2,0.05,140.42,133.4,73.94,59.46,0.45,5,2025-01,Profit,Normal
+ORD-2025-1168,2025-12-22,2025-12-29,CUST-109,Harry Roberts,Consumer,South East,Guildford,Furniture,Desk Lamp,First Class,43.64,22.86,2,0.0,87.28,87.28,45.72,41.56,0.48,7,2025-12,Profit,Normal
+ORD-2025-1169,2025-12-08,2025-12-11,CUST-138,Mia Wilson,Small Business,Scotland,Aberdeen,Office Supplies,Notebook Pack,First Class,11.6,4.94,1,0.05,11.6,11.02,4.94,6.08,0.55,3,2025-12,Profit,Normal
+ORD-2025-1170,2025-09-18,2025-09-20,CUST-130,Harry Roberts,Consumer,Midlands,Leicester,Furniture,Desk Lamp,Second Class,42.69,22.48,8,0.2,341.52,273.22,179.84,93.38,0.34,2,2025-09,Profit,Normal
+ORD-2025-1171,2025-10-10,2025-10-12,CUST-150,Harry Roberts,Small Business,Midlands,Nottingham,Office Supplies,Printer Paper,Second Class,17.41,9.09,6,0.0,104.46,104.46,54.54,49.92,0.48,2,2025-10,Profit,Normal
+ORD-2025-1172,2025-03-06,2025-03-14,CUST-187,Grace Johnson,Corporate,North West,Manchester,Furniture,Standing Desk,Standard Class,313.04,235.13,3,0.1,939.12,845.21,705.39,139.82,0.17,8,2025-03,Profit,High Value
+ORD-2025-1173,2025-03-08,2025-03-11,CUST-115,Grace Johnson,Consumer,Midlands,Coventry,Office Supplies,Printer Paper,Second Class,17.66,9.08,6,0.0,105.96,105.96,54.48,51.48,0.49,3,2025-03,Profit,Normal
+ORD-2025-1174,2025-06-27,2025-07-04,CUST-110,Isla Davies,Consumer,London,Croydon,Accessories,Keyboard,First Class,42.39,20.76,3,0.0,127.17,127.17,62.28,64.89,0.51,7,2025-06,Profit,Normal
+ORD-2025-1175,2025-11-11,2025-11-15,CUST-174,Mia Wilson,Consumer,London,Wembley,Office Supplies,Printer Paper,First Class,17.48,8.92,3,0.0,52.44,52.44,26.76,25.68,0.49,4,2025-11,Profit,Normal
+ORD-2025-1176,2025-10-16,2025-10-17,CUST-182,Ethan Walker,Corporate,North West,Preston,Accessories,USB-C Cable,First Class,15.19,6.35,5,0.0,75.95,75.95,31.75,44.2,0.58,1,2025-10,Profit,Normal
+ORD-2025-1177,2025-11-13,2025-11-17,CUST-137,Isla Davies,Corporate,North West,Bolton,Accessories,Mouse,Standard Class,25.86,9.94,2,0.05,51.72,49.13,19.88,29.25,0.6,4,2025-11,Profit,Normal
+ORD-2025-1178,2025-02-07,2025-02-12,CUST-159,Leo Taylor,Corporate,South East,Oxford,Electronics,Webcam,First Class,94.93,52.79,1,0.05,94.93,90.18,52.79,37.39,0.41,5,2025-02,Profit,Normal
+ORD-2025-1179,2025-06-26,2025-07-04,CUST-171,Noah Brown,Corporate,South East,Guildford,Accessories,Keyboard,Standard Class,44.97,21.75,1,0.05,44.97,42.72,21.75,20.97,0.49,8,2025-06,Profit,Normal
+ORD-2025-1180,2025-05-07,2025-05-09,CUST-178,Lily Thomas,Consumer,London,Greenwich,Office Supplies,Notebook Pack,Standard Class,12.15,4.83,1,0.15,12.15,10.33,4.83,5.5,0.53,2,2025-05,Profit,Normal
+ORD-2025-1181,2025-04-08,2025-04-13,CUST-163,Isla Davies,Corporate,Scotland,Aberdeen,Furniture,Desk Chair,Standard Class,163.32,122.05,2,0.1,326.64,293.98,244.1,49.88,0.17,5,2025-04,Profit,Normal
+ORD-2025-1182,2025-05-04,2025-05-06,CUST-163,Ethan Walker,Small Business,Scotland,Dundee,Electronics,Monitor,First Class,219.04,157.49,2,0.0,438.08,438.08,314.98,123.1,0.28,2,2025-05,Profit,Normal
+ORD-2025-1183,2025-02-25,2025-02-28,CUST-197,Lily Thomas,Corporate,London,London,Office Supplies,Notebook Pack,Standard Class,12.33,4.92,6,0.1,73.98,66.58,29.52,37.06,0.56,3,2025-02,Profit,Normal
+ORD-2025-1184,2025-07-05,2025-07-09,CUST-197,Grace Johnson,Corporate,London,Croydon,Furniture,Standing Desk,First Class,312.78,240.12,1,0.1,312.78,281.5,240.12,41.38,0.15,4,2025-07,Profit,Normal
+ORD-2025-1185,2025-02-19,2025-02-22,CUST-146,Mia Wilson,Consumer,Midlands,Coventry,Electronics,Webcam,First Class,95.37,53.3,4,0.0,381.48,381.48,213.2,168.28,0.44,3,2025-02,Profit,Normal
+ORD-2025-1186,2025-01-24,2025-01-25,CUST-166,Harry Roberts,Consumer,South East,Brighton,Office Supplies,Printer Paper,First Class,18.02,9.18,4,0.1,72.08,64.87,36.72,28.15,0.43,1,2025-01,Profit,Normal
+ORD-2025-1187,2025-03-25,2025-03-28,CUST-175,Oscar Evans,Small Business,London,Wembley,Office Supplies,Printer Paper,First Class,19.04,9.35,3,0.1,57.12,51.41,28.05,23.36,0.45,3,2025-03,Profit,Normal
+ORD-2025-1188,2025-09-01,2025-09-06,CUST-153,Ethan Walker,Corporate,South East,Guildford,Office Supplies,Printer Paper,First Class,19.55,8.72,2,0.05,39.1,37.15,17.44,19.71,0.53,5,2025-09,Profit,Normal
+ORD-2025-1189,2025-05-16,2025-05-23,CUST-173,Leo Taylor,Small Business,Midlands,Nottingham,Furniture,Desk Lamp,Standard Class,43.47,23.17,4,0.2,173.88,139.1,92.68,46.42,0.33,7,2025-05,Profit,Normal
+ORD-2025-1190,2025-03-17,2025-03-22,CUST-189,Noah Brown,Consumer,South East,Oxford,Accessories,USB-C Cable,Standard Class,16.31,5.81,1,0.05,16.31,15.49,5.81,9.68,0.63,5,2025-03,Profit,Normal
+ORD-2025-1191,2025-07-31,2025-08-05,CUST-160,Ava Smith,Small Business,South East,Reading,Office Supplies,Notebook Pack,Standard Class,11.6,4.88,2,0.1,23.2,20.88,9.76,11.12,0.53,5,2025-07,Profit,Normal
+ORD-2025-1192,2025-12-06,2025-12-09,CUST-158,Grace Johnson,Corporate,London,Wembley,Office Supplies,Printer Paper,First Class,16.47,8.81,2,0.15,32.94,28.0,17.62,10.38,0.37,3,2025-12,Profit,Normal
+ORD-2025-1193,2025-11-09,2025-11-13,CUST-138,Leo Taylor,Corporate,Midlands,Leicester,Furniture,Desk Chair,Second Class,155.14,115.69,7,0.05,1085.98,1031.68,809.83,221.85,0.22,4,2025-11,Profit,High Value
+ORD-2025-1194,2025-06-12,2025-06-15,CUST-192,Isla Davies,Corporate,London,Greenwich,Furniture,Desk Lamp,Standard Class,42.57,24.73,3,0.3,127.71,89.4,74.19,15.21,0.17,3,2025-06,Profit,Normal
+ORD-2025-1195,2025-07-22,2025-07-27,CUST-137,Ava Smith,Corporate,Midlands,Nottingham,Accessories,USB-C Cable,First Class,15.57,5.86,7,0.1,108.99,98.09,41.02,57.07,0.58,5,2025-07,Profit,Normal
+ORD-2025-1196,2025-12-02,2025-12-05,CUST-168,Isla Davies,Small Business,South East,Oxford,Electronics,Monitor,First Class,212.09,158.05,2,0.0,424.18,424.18,316.1,108.08,0.25,3,2025-12,Profit,Normal
+ORD-2025-1197,2025-05-05,2025-05-06,CUST-129,Ava Smith,Consumer,London,Croydon,Accessories,Headset,Second Class,66.3,40.78,6,0.0,397.8,397.8,244.68,153.12,0.38,1,2025-05,Profit,Normal
+ORD-2025-1198,2025-12-15,2025-12-20,CUST-120,Lily Thomas,Small Business,North West,Manchester,Furniture,Desk Chair,Second Class,167.55,112.84,1,0.1,167.55,150.8,112.84,37.96,0.25,5,2025-12,Profit,Normal
+ORD-2025-1199,2025-06-14,2025-06-17,CUST-183,Ethan Walker,Consumer,Midlands,Leicester,Office Supplies,Notebook Pack,First Class,11.18,5.27,1,0.1,11.18,10.06,5.27,4.79,0.48,3,2025-06,Profit,Normal
+ORD-2025-1200,2025-03-31,2025-04-03,CUST-104,Lily Thomas,Corporate,North West,Manchester,Furniture,Desk Lamp,Standard Class,41.81,24.14,5,0.3,209.05,146.34,120.7,25.64,0.18,3,2025-03,Profit,Normal
+ORD-2025-1201,2025-01-20,2025-01-21,CUST-142,Isla Davies,Corporate,Scotland,Aberdeen,Furniture,Desk Lamp,First Class,39.32,22.45,3,0.0,117.96,117.96,67.35,50.61,0.43,1,2025-01,Profit,Normal
+ORD-2025-1202,2025-09-16,2025-09-19,CUST-120,Harry Roberts,Small Business,Midlands,Coventry,Office Supplies,Printer Paper,Second Class,18.0,9.02,1,0.0,18.0,18.0,9.02,8.98,0.5,3,2025-09,Profit,Normal
+ORD-2025-1203,2025-06-01,2025-06-05,CUST-181,Lily Thomas,Corporate,London,Wembley,Furniture,Desk Lamp,First Class,41.24,23.57,4,0.0,164.96,164.96,94.28,70.68,0.43,4,2025-06,Profit,Normal
+ORD-2025-1204,2025-04-05,2025-04-13,CUST-100,Isla Davies,Corporate,London,London,Furniture,Desk Chair,Standard Class,153.17,114.35,2,0.3,306.34,214.44,228.7,-14.26,-0.07,8,2025-04,Loss,Normal
+ORD-2025-1205,2025-06-04,2025-06-08,CUST-146,Leo Taylor,Consumer,North West,Preston,Office Supplies,Notebook Pack,First Class,12.06,5.1,3,0.0,36.18,36.18,15.3,20.88,0.58,4,2025-06,Profit,Normal
+ORD-2025-1206,2025-07-27,2025-08-01,CUST-198,Isla Davies,Small Business,South East,Reading,Electronics,Monitor,Standard Class,226.26,148.03,6,0.15,1357.56,1153.93,888.18,265.75,0.23,5,2025-07,Profit,High Value
+ORD-2025-1207,2025-07-08,2025-07-12,CUST-119,Harry Roberts,Small Business,Scotland,Aberdeen,Electronics,Webcam,First Class,89.17,57.81,1,0.0,89.17,89.17,57.81,31.36,0.35,4,2025-07,Profit,Normal
+ORD-2025-1208,2025-10-03,2025-10-08,CUST-187,Ethan Walker,Consumer,South East,Oxford,Furniture,Desk Chair,First Class,162.13,111.56,5,0.2,810.65,648.52,557.8,90.72,0.14,5,2025-10,Profit,High Value
+ORD-2025-1209,2025-02-09,2025-02-16,CUST-164,Leo Taylor,Small Business,Midlands,Leicester,Office Supplies,Notebook Pack,First Class,12.74,5.02,1,0.1,12.74,11.47,5.02,6.45,0.56,7,2025-02,Profit,Normal
+ORD-2025-1210,2025-03-01,2025-03-06,CUST-165,Harry Roberts,Consumer,London,Greenwich,Accessories,Keyboard,Second Class,47.12,22.06,4,0.05,188.48,179.06,88.24,90.82,0.51,5,2025-03,Profit,Normal
+ORD-2025-1211,2025-10-16,2025-10-17,CUST-192,Ava Smith,Corporate,Midlands,Nottingham,Accessories,Keyboard,Second Class,48.71,23.54,2,0.1,97.42,87.68,47.08,40.6,0.46,1,2025-10,Profit,Normal
+ORD-2025-1212,2025-01-24,2025-01-27,CUST-107,Noah Brown,Corporate,North West,Manchester,Electronics,Laptop,Standard Class,841.54,644.09,4,0.05,3366.16,3197.85,2576.36,621.49,0.19,3,2025-01,Profit,High Value
+ORD-2025-1213,2025-11-25,2025-12-03,CUST-148,Harry Roberts,Corporate,South East,Reading,Accessories,Headset,Second Class,71.81,40.08,3,0.05,215.43,204.66,120.24,84.42,0.41,8,2025-11,Profit,Normal
+ORD-2025-1214,2025-12-01,2025-12-07,CUST-150,Grace Johnson,Consumer,Midlands,Coventry,Electronics,Monitor,First Class,211.51,159.25,1,0.2,211.51,169.21,159.25,9.96,0.06,6,2025-12,Profit,Normal
+ORD-2025-1215,2025-06-02,2025-06-05,CUST-148,Leo Taylor,Consumer,North West,Manchester,Accessories,Mouse,Second Class,26.06,9.3,4,0.05,104.24,99.03,37.2,61.83,0.62,3,2025-06,Profit,Normal
+ORD-2025-1216,2025-02-27,2025-02-28,CUST-102,Leo Taylor,Consumer,London,Croydon,Furniture,Desk Chair,Standard Class,152.43,105.62,3,0.15,457.29,388.7,316.86,71.84,0.18,1,2025-02,Profit,Normal
+ORD-2025-1217,2025-11-03,2025-11-07,CUST-105,Lily Thomas,Corporate,Midlands,Nottingham,Electronics,Monitor,Standard Class,217.63,159.45,5,0.0,1088.15,1088.15,797.25,290.9,0.27,4,2025-11,Profit,High Value
+ORD-2025-1218,2025-03-13,2025-03-17,CUST-193,Ethan Walker,Corporate,London,London,Office Supplies,Printer Paper,First Class,19.08,9.03,2,0.1,38.16,34.34,18.06,16.28,0.47,4,2025-03,Profit,Normal
+ORD-2025-1219,2025-05-02,2025-05-05,CUST-128,Lily Thomas,Corporate,North West,Preston,Accessories,USB-C Cable,Second Class,15.98,5.67,1,0.1,15.98,14.38,5.67,8.71,0.61,3,2025-05,Profit,Normal
+ORD-2025-1220,2025-11-17,2025-11-21,CUST-144,Lily Thomas,Small Business,Midlands,Coventry,Electronics,Laptop,Second Class,792.08,618.62,3,0.0,2376.24,2376.24,1855.86,520.38,0.22,4,2025-11,Profit,High Value
