@@ -1,5 +1,11 @@
 # Retail Sales Performance Analysis
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white) ![Data](https://img.shields.io/badge/Dataset-Synthetic-64748b)
+
+| Total revenue | Total profit | Unique orders |
+| :---: | :---: | :---: |
+| **£93,858.91** | **£23,931.82** | **220** |
+
 ## Project overview
 
 This is a beginner-friendly data analytics portfolio project. It analyses a synthetic retail sales dataset to understand revenue, profit, discount impact, regional performance, category performance, and monthly sales trends.
@@ -86,6 +92,16 @@ retail-sales-analysis-github-ready/
 - Lowest profit category: **Office Supplies** with **£997.42** profit
 - Strongest revenue month: **2025-01** with **£13,460.31** revenue
 - Average discount on loss-making orders: **30.0%** compared with **6.0%** on profitable orders
+
+## Visual analysis
+
+![Revenue by region](outputs/charts/revenue_by_region.png)
+
+![Profit by category](outputs/charts/profit_by_category.png)
+
+![Monthly revenue trend](outputs/charts/monthly_revenue_trend.png)
+
+![Discount by profit status](outputs/charts/avg_discount_by_profit_status.png)
 
 ## Recommendations
 
